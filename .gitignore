@@ -1,0 +1,55 @@
+# Python virtual environment — never push this
+venv/
+.venv/
+env/
+
+# Python cache files — auto-generated, not needed
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# Dataset folders — too large for GitHub (hundreds of MB)
+fever/
+squad/
+data/
+knowledge_base/
+wiki-pages/
+
+# FAISS index files — auto-generated locally
+*.index
+*.faiss
+universal_faiss_index/
+
+# Environment variables and secrets
+.env
+.env.local
+*.key
+*.secret
+
+# VS Code settings — personal to your machine
+.vscode/
+*.code-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+*.txt.log
+
+# Test files — optional, keep if you want them in repo
+# test_hallucination.py
+# test_llm.py
+# test.py
+
+# Temporary files
+*.tmp
+*.temp
